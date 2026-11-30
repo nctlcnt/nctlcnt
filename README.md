@@ -20,11 +20,11 @@ Code with 💗 (mostly)
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     7 hrs 12 mins         █████████▓░░░░░░░░░░░░░░░   39.20 %
-Other        4 hrs 54 mins         ██████▓░░░░░░░░░░░░░░░░░░   26.70 %
-Python       2 hrs 24 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.06 %
-Bash         1 hr 47 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.70 %
-TypeScript   1 hr 11 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.49 %
+Markdown     8 hrs 52 mins         ██████████▒░░░░░░░░░░░░░░   41.15 %
+Other        5 hrs 31 mins         ██████▒░░░░░░░░░░░░░░░░░░   25.62 %
+Python       3 hrs 7 mins          ███▓░░░░░░░░░░░░░░░░░░░░░   14.47 %
+Bash         1 hr 47 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.28 %
+TypeScript   1 hr 14 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.74 %
 ```
 
 <!--END_SECTION:waka-->
